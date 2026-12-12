@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project dataset
+Dataset/
+dataset/
+
+# Model weights and checkpoints
+models/*
+!models/.gitkeep
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+
+# Project results
+results/metrics/*
+!results/metrics/.gitkeep
+results/figures/*
+!results/figures/.gitkeep
+
+# Logs
+*.log
+

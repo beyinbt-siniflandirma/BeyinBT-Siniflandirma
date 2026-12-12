@@ -1,0 +1,30 @@
+
+{
+  "project_name": "BeyinBT-Siniflandirma",
+  "num_classes": 5,
+  "class_names": [
+    "Hydrocephalus",
+    "Intracerebral Hemorrhage",
+    "Ischemic Stroke",
+    "Normal",
+    "Traumatic Skull Fracture"
+  ],
+  "image_size": 224,
+  "batch_size": 16,
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "seed": 42,
+  "pretrained": true,
+  "num_workers": 2,
+  "device": "auto",
+  "models": [
+    "ResNet50",
+    "DenseNet121",
+    "EfficientNetB0"
+  ],
+  "paths": {
+    "dataset": "Dataset",
+    "models": "models",
+    "results": "results"
+  }
+}

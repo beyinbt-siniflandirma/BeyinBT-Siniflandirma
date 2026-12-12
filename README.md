@@ -1,2 +1,4 @@
-# BeyinBT-Siniflandirma
-Derin öğrenme yöntemleriyle beyin BT görüntülerinin beş sınıfta sınıflandırılması
+
+# Beyin BT Görüntülerinin Beş Sınıfta Sınıflandırılması
+
+Bu proje, derin öğrenme yöntemlerinden yararlanarak beyin bilgisayarlı tomografi (BT) görüntülerinin beş farklı sınıfta (Hydrocephalus, Intracerebral Hemorrhage, Ischemic Stroke, Normal ve Traumatic Skull Fracture) sınıflandırılmasını amaçlamaktadır. Çalışma kapsamında ResNet50, DenseNet121 ve EfficientNetB0 mimarileri kullanılarak modeller geliştirilecek ve performansları karşılaştırılacaktır. Modellerin başarısı doğruluk (Accuracy), kesinlik (Precision), duyarlılık (Recall), F1 skoru ve karmaşıklık matrisi gibi değerlendirme ölçütleriyle incelenecektir. Ayrıca Grad-CAM yöntemi kullanılarak modellerin görüntüler üzerinde odaklandığı bölgeler görselleştirilecektir. Proje, akademik araştırma ve deneysel değerlendirme amacı taşımakta olup klinik tanı veya tedavi amacıyla kullanılmak üzere tasarlanmamıştır.
